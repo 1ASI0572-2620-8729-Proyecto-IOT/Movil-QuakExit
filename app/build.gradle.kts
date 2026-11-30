@@ -1,4 +1,4 @@
-﻿plugins {
+plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
@@ -12,8 +12,8 @@ android {
         applicationId = "com.quakexit.app"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "2.0.0"
         // URL base configurable: emulador por defecto; cambiar por la URL de Render o desde Ajustes.
         val baseUrl = (project.findProperty("API_BASE_URL") as String?) ?: "http://10.0.2.2:8080/api/v1/"
         buildConfigField("String", "DEFAULT_BASE_URL", "\"$baseUrl\"")
